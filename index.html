@@ -226,8 +226,8 @@ const EX={
   mistake:"Hips sagging, elbows flared wide",easier:"Hands on the bed edge",alt:null,q:"push up proper form",
   anim:{A:{hip:[90,149],t:-27,h1:[137,183],f1:[28,180],ft1:60},B:{hip:[96,169],t:-9,h1:[137,183],f1:[28,180],ft1:60}}},
  row:{name:"One-arm dumbbell row",target:"Lats (back width) · mid back · biceps",sets:4,reps:"10–15 each arm",rest:60,
-  steps:["No bench needed. Big step forward with one leg, dumbbell in the opposite hand","Free hand rests on your front knee, back flat, lean forward","Pull the elbow back to your hip pocket","Lower slowly until the arm is straight"],
-  mistake:"Rounding the back or twisting to swing the weight up",easier:"Use fewer plates",alt:null,q:"split stance one arm dumbbell row no bench",
+  steps:["Stand with feet hip-width, side by side. Dumbbell in one hand","Put your free hand on a wall or door frame (or your thigh). Bend knees a little, lean forward, back flat","Pull the elbow back to your hip pocket","Lower slowly until the arm is straight"],
+  mistake:"Rounding the back or twisting to swing the weight up",easier:"Use fewer plates",alt:null,q:"standing single arm dumbbell bent over row",
   anim:{props:"db",oneHand:true,
    A:{hip:[90,122],t:-28,h1:[134,150],h2:[113,146],f1:[62,184],f2:[116,184]},
    B:{hip:[90,122],t:-28,h1:[110,114],h2:[113,146],f1:[62,184],f2:[116,184]}}},
@@ -470,7 +470,7 @@ function infoHTML(){
 /* ================= REAL VIDEO DEMOS =================
    [YouTube id, start second, tall(1 = vertical video)]. Loops a 20 s window, muted.
    "Earlier / Later" nudges are saved on this device per exercise. */
-const VID={"bbpress": ["kI39qPAxfxY", 0], "dbpress": ["XrS7i5H74XU", 0], "overtri": ["pmJdxwexK8o", 0, 1], "skull": ["noxoJMfuP6Q", 0], "pushfin": ["XIHO5t_VBPQ", 0], "row": ["5wxJNcw3jqM", 0], "bbrow": ["-xlBxIMqh3A", 0], "pullover": ["KwmwDhgEJi0", 0], "bbcurl": ["dDI8ClxRS04", 0], "hammer": ["0IAM2YtviQY", 0], "lateral": ["3imgnzefUog", 0], "goblet": ["7-80HiXX1K8", 0], "rdl": ["e1pFg9Rz55k", 0], "lunge": ["CYFMyi0MCKc", 0], "dbcalf": ["wxwY7GXxL4k", 0], "plank": ["tgbrMdfuGJA", 0], "bbohp": ["8E4oWpi0RkA", 0], "uprow": ["Xpu0C50pD-U", 0], "revfly": ["ZRK6-pdBpA4", 0, 1], "altcurl": ["3OZ2MT_5r3Q", 0], "wristcurl": ["r5-nYE_1CXo", 0], "revwrist": ["_--8gPGfzw8", 0], "platecrunch": ["1YSxi0qv3wg", 0], "deadbug": ["d3PjEIuyis8", 0, 1], "platetwist": ["Nl-txzo-7WQ", 0], "sideplank": ["7XrOc9b3fhs", 0], "revcrunch": ["lmSP-c1X_iY", 0]};
+const VID={"bbpress": ["kI39qPAxfxY", 0], "dbpress": ["XrS7i5H74XU", 0], "overtri": ["pmJdxwexK8o", 0, 1], "skull": ["noxoJMfuP6Q", 0], "pushfin": ["XIHO5t_VBPQ", 0], "row": ["FIr1No-M_sQ", 0], "bbrow": ["-xlBxIMqh3A", 0], "pullover": ["KwmwDhgEJi0", 0], "bbcurl": ["dDI8ClxRS04", 0], "hammer": ["0IAM2YtviQY", 0], "lateral": ["3imgnzefUog", 0], "goblet": ["7-80HiXX1K8", 0], "rdl": ["e1pFg9Rz55k", 0], "lunge": ["CYFMyi0MCKc", 0], "dbcalf": ["wxwY7GXxL4k", 0], "plank": ["tgbrMdfuGJA", 0], "bbohp": ["8E4oWpi0RkA", 0], "uprow": ["Xpu0C50pD-U", 0], "revfly": ["ZRK6-pdBpA4", 0, 1], "altcurl": ["3OZ2MT_5r3Q", 0], "wristcurl": ["r5-nYE_1CXo", 0], "revwrist": ["_--8gPGfzw8", 0], "platecrunch": ["1YSxi0qv3wg", 0], "deadbug": ["d3PjEIuyis8", 0, 1], "platetwist": ["Nl-txzo-7WQ", 0], "sideplank": ["7XrOc9b3fhs", 0], "revcrunch": ["lmSP-c1X_iY", 0]};
 const CLIP=20;
 let ytReady=null, ytPlayer=null;
 function loadYT(){
